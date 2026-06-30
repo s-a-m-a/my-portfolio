@@ -37,8 +37,7 @@ const Header = () => {
         transition={{ duration: 1, delay: 0.6 }}
         className='max-w-2xl mx-auto font-Ovo text-lg sm:text-xl text-gray-700 dark:text-gray-300 mb-4 leading-relaxed tracking-wide'
       >
-        Hey, I'm Sama — a QA Engineer with a strong passion for front-end development.  
-        I enjoy building intuitive, user-friendly interfaces while ensuring top-notch quality in everything I do.
+        Hi! I'm Sama, A Software Test Engineer with hands-on experience in manual testing of mission-critical defense, medical, enterprise, web, and mobile applications. Passionate about quality and continuous learning, I also enjoy building modern web applications to expand my technical expertise and explore the creative side of software development.
       </motion.p>
 
       {/* Additional Details with Text Refinement */}
@@ -48,7 +47,7 @@ const Header = () => {
         transition={{ duration: 1, delay: 0.8 }}
         className='max-w-2xl mx-auto font-Ovo text-md sm:text-lg text-gray-500 dark:text-gray-400'
       >
-        Whether it's ensuring quality or crafting beautiful web experiences, I bring precision and creativity to both worlds.
+        I'm passionate about delivering reliable, high-quality software through thorough testing and continuous learning. Outside of my professional work, I enjoy building modern web applications to further develop my technical skills.
       </motion.p>
 
       {/* Buttons with Hover Effects */}

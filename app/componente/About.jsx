@@ -33,9 +33,28 @@ const About = ({ isDarkMode }) => {
       icons: aboutMe,
       content: (
         <div className="space-y-3 mt-4">
-          <p>Hello, I'm Sama — a versatile Software QA Engineer and Front-End Developer with a passion for crafting reliable and engaging web experiences. I specialize in both manual and automation testing (Selenium + Java), and in building responsive, accessible UIs using React, Next.js, and Tailwind CSS.</p>
-          <p>My journey bridges the gap between quality assurance and front-end development, allowing me to create user interfaces that are not only visually appealing but also robust and thoroughly tested.</p>
-          <p>I've contributed to impactful projects across defense, medical, and web domains—delivering quality, usability, and performance with every solution.</p>
+          <p>
+      I'm a Software Quality Assurance Engineer with over two years of hands-on
+      experience in manual testing at Bharat Electronics Limited (BEL), where
+      I've worked on mission-critical defense, medical, and enterprise
+      applications. My experience includes functional, integration, regression,
+      exploratory, and system testing, along with defect reporting, validation,
+      and close collaboration with developers to ensure high-quality software.
+    </p>
+
+    <p>
+      I also have beginner-level exposure to Selenium with Java, JIRA, JMeter,
+      LoadRunner. While my primary expertise is manual testing, I'm continuously learning automation testing to expand my
+      skill set.
+    </p>
+
+    <p>
+      Beyond QA, I genuinely enjoy designing and developing modern, responsive
+      websites using React, Next.js, JavaScript, TypeScript, and Tailwind CSS.
+      Although I don't have professional experience as a web developer yet, I
+      love building personal projects that help me improve my skills and create
+      intuitive user experiences.
+    </p>
         </div>
       ),
     },
@@ -44,8 +63,14 @@ const About = ({ isDarkMode }) => {
       icons: education,
       content: (
         <div className="space-y-3 mt-4">
-          <p><strong>BE in Computer Science</strong> – Visvesvaraya Technological University (VTU), Karnataka, India</p>
-          <p>Graduated with a CGPA of 8.10. I developed a keen interest in web development and programming during my studies and worked on various projects that deepened my understanding of computer science concepts.</p>
+          <p>
+  <strong>Bachelor of Engineering in Computer Science</strong> –
+  Visvesvaraya Technological University (VTU), Karnataka, India
+</p>
+
+<p>
+  Graduated with a CGPA of <strong>8.10/10</strong>.
+</p>
         </div>
       ),
     },
@@ -55,31 +80,39 @@ const About = ({ isDarkMode }) => {
   content: (
     <div className="space-y-5 mt-4 text-[15px] font-Ovo">
       
-      {/* Trainee Engineer */}
+    
       <div>
         <p className="text-lg font-semibold text-gray-900 dark:text-white">
-          Trainee Engineer – 1 (Software QA)
+          Software Test Engineer
         </p>
         <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
-          Bharat Electronics Limited (BEL), Bengaluru, India &nbsp; | &nbsp; June 2025 – Present
+          Bharat Electronics Limited (BEL), Bengaluru, India | Feb 2024 – Present
         </p>
+         <p>
+          As a Software Test Engineer at BEL, I've been responsible for ensuring
+          the quality and reliability of mission-critical applications across the
+          Defense, Navy, Medical, GIS, and enterprise domains. My primary focus
+          has been manual testing, where I execute functional, regression,
+          integration, exploratory, and system testing throughout the software
+          development lifecycle.
+        </p>
+
         <p>
-          Worked on critical defense systems involving both web and embedded modules. Designed and executed functional, regression, and exploratory test cases; automated scenarios using Selenium and TestNG (boosting test efficiency by 30%). Collaborated with developers via JIRA to reduce issue resolution time by 25%. Conducted system-level performance testing using JMeter with a primary focus on defense-grade applications.
+          I work closely with developers and stakeholders to validate
+          requirements, identify defects, verify fixes, and ensure seamless
+          communication between interconnected systems. My experience also
+          includes defect management using JIRA, backend validation, data
+          verification, and supporting successful software releases.
+        </p>
+
+        <p>
+          In addition to manual testing, I have beginner-level exposure to
+          Selenium with Java, TestNG, and JMeter, and I'm continuously expanding
+          my automation testing skills while maintaining a strong foundation in
+          quality assurance.
         </p>
       </div>
 
-      {/* Graduate Apprentice */}
-      <div>
-        <p className="text-lg font-semibold text-gray-900 dark:text-white">
-          Graduate Apprentice Trainee (Software QA)
-        </p>
-        <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
-          Bharat Electronics Limited (BEL), Bengaluru, India &nbsp; | &nbsp; Feb 2024 – Feb 2025
-        </p>
-        <p>
-          Tested applications across defense, navy, and medical domains. Automated UI flows using Selenium and TestNG; performed functional and integration testing; logged and tracked defects in JIRA. Carried out performance testing using JMeter and LoadRunner. Executed 3500+ test cases with 99% traceability and achieved a 95% bug closure rate.
-        </p>
-      </div>
 
     </div>
   ),

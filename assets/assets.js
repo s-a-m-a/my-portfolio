@@ -9,6 +9,11 @@ import aboutme from './aboutme.png';
 import aboutmedark from './aboutmedark.png';
 import vscode from './vscode.png';
 
+
+
+
+
+
 import figma from './figma.png';
 import git from './git.png';
 import mongodb from './mongodb.png';
@@ -47,6 +52,7 @@ import firebase from './firebase.png';
 import Manual_Testing from './Manual_testing.png';
 import Automation_Testing from './Automation_testing.png';
 import selenium from './selenium.png';
+
 
 
 
